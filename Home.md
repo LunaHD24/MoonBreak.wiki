@@ -1,10 +1,10 @@
 ## Quick Links
-- [Gradle/Maven Integration](https://github.com/LunaHD24/MoonBreak/wiki/Home#gradlemaven-integration)
+- [Integration](https://github.com/LunaHD24/MoonBreak/wiki/Home#gradlemaven-integration)
 - [Custom Blocks](https://github.com/LunaHD24/MoonBreak/wiki/CustomBlocks)<br>
 - [Custom Tools](https://github.com/LunaHD24/MoonBreak/wiki/CustomTools)<br>
 - [Item Properties](https://github.com/LunaHD24/MoonBreak/wiki/CustomTools#itemproperties)
 
-## Gradle/Maven Integration
+## Integration
 
 ### Gradle
 Kotlin
