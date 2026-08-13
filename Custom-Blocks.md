@@ -14,13 +14,13 @@ You will need to reference your CustomBlockType for registering and actually cre
 public class CustomBlocks {
     private static CustomBlockType register(Key key, Material material, float hardness) {
         CustomBlockType type = CustomBlockType.of(material, hardness);
-        BuiltinRegistries.register(key, type);
+        BuiltinRegistries.BLOCK_TYPE.register(key, type);
         return type;
     }
 
     private static CustomBlockType register(Key key, Material material, Material copyHardness) {
         CustomBlockType type = CustomBlockType.of(material, copyHardness);
-        BuiltinRegistries.register(key, type);
+        BuiltinRegistries.BLOCK_TYPE.register(key, type);
         return type;
     }
 }
