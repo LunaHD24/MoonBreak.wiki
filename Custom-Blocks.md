@@ -9,7 +9,7 @@ CustomBlockType LIGHT_OBSIDIAN = CustomBlockType.of(Material.OBSIDIAN, 1.5f); //
 CustomBlockType LIGHT_OBSIDIAN = CustomBlockType.of(Material.OBSIDIAN, Material.STONE); // Equates to 1.5
 ```
 ### Easy Access
-You will need to reference your CustomBlockType for registering and actually creating your Custom Blocks later, which is why an easy way for accessing them will be of tremendous help. We will start off with a `CustomBlocks` class including some helper methods for registering. One for a direct hardness value and another to copy the hardness.
+You will need to reference your CustomBlockType for registering and actually placing your Custom Blocks later, which is why an easy way for accessing them will be of tremendous help. We will start off with a `CustomBlocks` class including some helper methods for registering. One for a direct hardness value and another to copy the hardness.
 ```java
 public class CustomBlocks {
     private static CustomBlockType register(Key key, Material material, float hardness) {
@@ -31,11 +31,9 @@ public static final CustomBlockType LIGHT_OBSIDIAN = register(Key.key("test:ligh
 ```
 
 ## Placing in world
-Now that we have successfully created and registered our CustomBlockType, we can actually create our Custom Blocks and place them in the world. We can either define a Location beforehand during instantiation or later using `CustomBlock#location(Location)`. Just make sure to set the Location before trying to place it in world.
+Now that we have successfully created and registered our CustomBlockType, we can actually place our Custom Blocks and place them in the world. For this, we will need the CustomBlockManager which is easily obtained by calling `CustomBlockManager.manager()`.
 ```java
-CustomBlock block = CustomBlock.of(CustomBlocks.LIGHT_OBSIDIAN);
-block.location(new Location(0, 70, 0));
-block.placeInWorld();
+CustomBlockManager.manager().place(yourLocation, LIGHT_OBSIDIAN);
 ```
 Our Custom Block is now placed in-world and we can finally break it! It should behave the same way as a stone block, but drop obsidian instead.<br>
 *insert GIF*
