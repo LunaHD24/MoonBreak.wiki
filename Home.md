@@ -2,7 +2,6 @@
 - [Integration](https://github.com/LunaHD24/MoonBreak/wiki/Home#gradlemaven-integration)
 - [Custom Blocks](https://github.com/LunaHD24/MoonBreak/wiki/CustomBlocks)<br>
 - [Custom Tools](https://github.com/LunaHD24/MoonBreak/wiki/CustomTools)<br>
-- [Item Properties](https://github.com/LunaHD24/MoonBreak/wiki/CustomTools#itemproperties)
 
 ## Integration
 
@@ -14,7 +13,7 @@ repositories {
 }
 
 dependencies {
-    compileOnly("dev.lunaa.moonbreak:moonbreak-api:1.0.0")
+    compileOnly("dev.lunaa.moonbreak:moonbreak-api:1.1.0")
 }
 ```
 Groovy
@@ -26,7 +25,7 @@ repositories {
 }
 
 dependencies {
-    compileOnly 'dev.lunaa.moonbreak:moonbreak-api:1.0.0'
+    compileOnly 'dev.lunaa.moonbreak:moonbreak-api:1.1.0'
 }
 ```
 
@@ -42,7 +41,7 @@ dependencies {
     <dependency>
         <groupId>dev.lunaa.moonbreak</groupId>
         <artifactId>moonbreak-api</artifactId>
-        <version>1.0.0</version>
+        <version>1.1.0</version>
         <scope>provided</scope>
     </dependency>
 </dependencies>
