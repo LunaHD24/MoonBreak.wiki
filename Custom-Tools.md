@@ -1,7 +1,7 @@
 Just like Custom Blocks, Custom Tools are based on a CustomToolType. A CustomToolType controls the behaviour and looks of its Tools. This page will only cover the basics and some concepts. For more information on a specific topic or method, please refer to the [Javadocs]().
 
 ## Basics
-CustomToolTypes require at minimum a display name, a base material for the itemstack, a mining speed (defaults to the base material one, if present and not set) and, if the base material is not damageable, a maximum durability. If the base material is damageable, its maximum durability will be used if none is set.
+CustomToolTypes require at minimum a display name, a base material for the itemstack, a mining level (otherwise acts like the players hand), a mining speed (defaults to the base material one, if present and not set) and, if the base material is not damageable, a maximum durability. If the base material is damageable, its maximum durability will be used if none is set.
 
 Configurable options of a CustomToolType are:
 - Display Name
@@ -22,6 +22,7 @@ CustomToolType WOOD_DIA_PICKAXE = CustomToolType.builder()
         .name(Component.text("Wooden Diamond Pickaxe"))
         .material(Material.WOODEN_PICKAXE)
         .speed(CustomToolType.MiningSpeed.DIAMOND) // Like with Custom Blocks, this can also just be a decimal value
+        .miningLevel(CustomToolType.MiningLevel.DIAMOND) // This can also be any positive full number
         .includeVanillaMineables(true) // Makes sure blocks breakable by all pickaxes and not specified further are actually breakable
         .build();
 ```
