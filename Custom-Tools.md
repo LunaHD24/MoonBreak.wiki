@@ -29,8 +29,11 @@ CustomToolType WOOD_DIA_PICKAXE = CustomToolType.builder()
 
 ### Easy Access
 Just like with CustomBlockTypes, CustomToolTypes also need to be registered. We will create a `CustomTools` class including a similar register helper method.
+**Very important!** We will need to call the static `init()` method in our `onEnable()`, as due to how Java behaves and loads classes, our CustomToolTypes would not get registered until accessed which will throw upon using a tool as MoonBreak is not aware of our types yet.
 ```java
 public class CustomTools {
+    public static void init() {}
+
     private static CustomToolType register(Key key, CustomToolType.Builder builder) {
         CustomToolType type = builder.build();
         BuiltinRegistries.TOOL_TYPE.register(key, type);
