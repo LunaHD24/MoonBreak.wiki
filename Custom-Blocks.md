@@ -10,7 +10,7 @@ CustomBlockType LIGHT_OBSIDIAN = CustomBlockType.of(Material.OBSIDIAN, Material.
 ```
 ### Easy Access
 You will need to reference your CustomBlockType for registering and actually placing your Custom Blocks later, which is why an easy way for accessing them will be of tremendous help. We will start off with a `CustomBlocks` class including some helper methods for registering. One for a direct hardness value and another to copy the hardness.<p>
-**Very important!** We will need to call the static `init()` method in our `onEnable()`, as due to how Java behaves and loads classes, our CustomBlockTypes would not get registered until accessed which will throw upon loading chunks as MoonBreak is not aware of our types.
+**Very important!** We will need to call the static `init()` method in our `onEnable()`, as due to how Java behaves and loads classes, our CustomBlockTypes would not get registered until accessed which will throw upon loading chunks as MoonBreak is not aware of our types yet.
 ```java
 public class CustomBlocks {
     public static void init() {}
