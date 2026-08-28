@@ -46,3 +46,10 @@ dependencies {
     </dependency>
 </dependencies>
 ```
+
+## Deinstallation
+Blocks are stored in the chunks PersistentDataContainer. If you want to completely remove any data left behind by the MoonBreak API, you can do so by running the following command.
+```
+/moonbreak cleanup
+```
+You then need to manually confirm the cleanup by clicking on the chat message. Keep in mind that, to avoid massive amounts of chunk loads, unloaded chunks will not be loaded for cleanup. Any unloaded chunk still containing trailing data will be cleaned up upon being loaded, which is why, if you are unsure every chunk has been loaded to ensure cleanup, it is recommended to keep the plugin on your server for some time to make sure any trailing data has properly been cleaned up. This might be addressed in a future update to include an option for loading all chunks to avoid having the plugin installed for longer than actually needed.
