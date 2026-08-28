@@ -49,6 +49,8 @@ public static final CustomToolType WOOD_DIA_PICKAXE = register(
             .name(Component.text("Wooden Diamond Pickaxe"))
             .material(Material.WOODEN_PICKAXE)
             .speed(CustomToolType.MiningSpeed.DIAMOND)
+            .miningLevel(CustomToolType.MiningLevel.DIAMOND)
+            .includeVanillaMineables(true)
 );
 ```
 
