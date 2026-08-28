@@ -1,7 +1,12 @@
 ## Quick Links
-- [Integration](https://github.com/LunaHD24/MoonBreak/wiki/Home#gradlemaven-integration)
-- [Custom Blocks](https://github.com/LunaHD24/MoonBreak/wiki/CustomBlocks)<br>
-- [Custom Tools](https://github.com/LunaHD24/MoonBreak/wiki/CustomTools)<br>
+- [Installation](https://github.com/LunaHD24/MoonBreak/wiki/Home#installation)
+- [Integration](https://github.com/LunaHD24/MoonBreak/wiki/Home#integration)
+- [Custom Blocks](https://github.com/LunaHD24/MoonBreak/wiki/Custom-Blocks)
+- [Custom Tools](https://github.com/LunaHD24/MoonBreak/wiki/Custom-Tools)
+
+## Installation
+Download the newest version of the plugin under [Releases](https://github.com/LunaHD24/MoonBreak/releases) and put it into your `plugins` folder.
+The plugin itself does not change anything until content is added through the API.
 
 ## Integration
 
