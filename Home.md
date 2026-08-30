@@ -5,7 +5,11 @@
 - [Custom Tools](https://github.com/LunaHD24/MoonBreak/wiki/Custom-Tools)
 
 ## Installation
-Download the newest version of the plugin under [Releases](https://github.com/LunaHD24/MoonBreak/releases) and put it into your `plugins` folder.
+**Careful!** There are two version of releases:
+- **no suffix** (compatible with `26.x`, min. Java 25+)
+- **with the suffix** `-1.21.3` (compatible with `1.21.3-1.21.11`, min. Java 21+)
+
+Download the *correct* version of the plugin under [Releases](https://github.com/LunaHD24/MoonBreak/releases) and put it into your `plugins` folder.
 The plugin itself does not change anything until content is added through the API.
 
 ## Integration
