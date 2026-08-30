@@ -19,7 +19,7 @@ repositories {
 }
 
 dependencies {
-    compileOnly("dev.lunaa.moonbreak:moonbreak-api:1.1.0")
+    compileOnly("dev.lunaa.moonbreak:moonbreak-api:1.2.0")
 }
 ```
 Groovy
@@ -31,7 +31,7 @@ repositories {
 }
 
 dependencies {
-    compileOnly 'dev.lunaa.moonbreak:moonbreak-api:1.1.0'
+    compileOnly 'dev.lunaa.moonbreak:moonbreak-api:1.2.0'
 }
 ```
 
@@ -47,7 +47,7 @@ dependencies {
     <dependency>
         <groupId>dev.lunaa.moonbreak</groupId>
         <artifactId>moonbreak-api</artifactId>
-        <version>1.1.0</version>
+        <version>1.2.0</version>
         <scope>provided</scope>
     </dependency>
 </dependencies>
