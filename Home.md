@@ -59,5 +59,5 @@ Blocks are stored in the chunks PersistentDataContainer. If you want to complete
 /moonbreak cleanup
 ```
 You then need to manually confirm the cleanup by clicking on the chat message. A progress bar will appear.
-> [!IMPORTANT]
+> [!WARNING]
 > **Do not** stop the server during this process as after completion the index, on where remaining data is stored, is cleared. Stopping the server during cleanup **will** leave residual data.
