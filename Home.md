@@ -19,7 +19,7 @@ repositories {
 }
 
 dependencies {
-    compileOnly("dev.lunaa.moonbreak:moonbreak-api:1.2.0")
+    compileOnly("dev.lunaa.moonbreak:moonbreak-api:1.2.1")
 }
 ```
 Groovy
@@ -31,7 +31,7 @@ repositories {
 }
 
 dependencies {
-    compileOnly 'dev.lunaa.moonbreak:moonbreak-api:1.2.0'
+    compileOnly 'dev.lunaa.moonbreak:moonbreak-api:1.2.1'
 }
 ```
 
@@ -47,7 +47,7 @@ dependencies {
     <dependency>
         <groupId>dev.lunaa.moonbreak</groupId>
         <artifactId>moonbreak-api</artifactId>
-        <version>1.2.0</version>
+        <version>1.2.1</version>
         <scope>provided</scope>
     </dependency>
 </dependencies>
@@ -58,4 +58,6 @@ Blocks are stored in the chunks PersistentDataContainer. If you want to complete
 ```
 /moonbreak cleanup
 ```
-You then need to manually confirm the cleanup by clicking on the chat message. Keep in mind that, to avoid massive amounts of chunk loads, unloaded chunks will not be loaded for cleanup. Any unloaded chunk still containing trailing data will be cleaned up upon being loaded, which is why, if you are unsure every chunk has been loaded to ensure cleanup, it is recommended to keep the plugin on your server for some time to make sure any trailing data has properly been cleaned up. This might be addressed in a future update to include an option for loading all chunks to avoid having the plugin installed for longer than actually needed.
+You then need to manually confirm the cleanup by clicking on the chat message. A progress bar will appear.
+> [!IMPORTANT]
+> **Do not** stop the server during this process as after completion the index, on where remaining data is stored, is cleared. Stopping the server during cleanup **will** leave residual data.
